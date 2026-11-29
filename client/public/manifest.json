@@ -1,0 +1,16 @@
+{
+  "name": "General-ly",
+  "short_name": "General-ly",
+  "description": "Voice-based smart grocery ordering connecting customers with nearby Kirana stores",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FDF4F7",
+  "theme_color": "#A23B66",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
